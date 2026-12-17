@@ -22,7 +22,7 @@ export default function CodeWindow() {
 <span className="c">// A little about me</span>{'\n'}
 <span className="k">const</span> <span className="v">developer</span> = {'{'}{'\n'}
 {'  '}name: <span className="s">&quot;Astha Ankola&quot;</span>,{'\n'}
-{'  '}education: <span className="s">&quot;B.Tech IT&quot;</span>,{'\n'}
+{'  '}education: <span className="s">&quot;B.Tech Computer Engineering&quot;</span>,{'\n'}
 {'  '}interests: [{'\n'}
 {'    '}<span className="s">&quot;Full-Stack Development&quot;</span>,{'\n'}
 {'    '}<span className="s">&quot;Data Structures &amp; Algorithms&quot;</span>,{'\n'}

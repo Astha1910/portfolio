@@ -1,6 +1,8 @@
 import { useState } from 'react'
 
-const EMAIL = 'you@example.com' // change this to your email
+const EMAIL = 'asthaankola1904@gmail.com'
+const GITHUB = '#'   // paste your GitHub profile URL here
+const LINKEDIN = '#' // paste your LinkedIn profile URL here
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' })
@@ -36,7 +38,7 @@ export default function Contact() {
         <button className="btn p" type="submit">Send message</button>
       </form>
       <p className="sub" style={{ marginTop: 24 }}>
-        <a href="#">GitHub</a> &nbsp;·&nbsp; <a href="#">LinkedIn</a> &nbsp;·&nbsp; <a href="#">Résumé</a>
+        <a href={GITHUB} target="_blank" rel="noreferrer">GitHub</a> &nbsp;·&nbsp; <a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn</a> &nbsp;·&nbsp; <a href="/astha_resume.pdf" target="_blank" rel="noreferrer">Résumé</a>
       </p>
     </section>
   )

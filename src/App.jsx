@@ -3,11 +3,12 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
+import Achievements from './components/Achievements'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import useActiveSection from './hooks/useActiveSection'
 
-const SECTION_IDS = ['home', 'about', 'skills', 'projects', 'contact']
+const SECTION_IDS = ['home', 'about', 'skills', 'projects', 'achievements', 'contact']
 
 export default function App() {
   const active = useActiveSection(SECTION_IDS)
@@ -19,6 +20,7 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <Achievements />
         <Contact />
       </main>
       <Footer />

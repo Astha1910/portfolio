@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { projects } from '../data/projects'
 import ProjectCard from './ProjectCard'
 
-const filters = [['all', 'All'], ['web', 'Web apps'], ['backend', 'Backend'], ['tools', 'Tools']]
+const filters = [['all', 'All'], ['web', 'Web apps'], ['iot', 'IoT / Embedded'], ['desktop', 'Desktop']]
 
 export default function Projects() {
   const [filter, setFilter] = useState('all')

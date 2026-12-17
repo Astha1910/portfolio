@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const links = [['home', 'Home'], ['about', 'About'], ['skills', 'Skills'], ['projects', 'Projects'], ['contact', 'Contact']]
+const links = [['home', 'Home'], ['about', 'About'], ['skills', 'Skills'], ['projects', 'Projects'], ['achievements', 'Achievements'], ['contact', 'Contact']]
 
 export default function Navbar({ active }) {
   const [open, setOpen] = useState(false)

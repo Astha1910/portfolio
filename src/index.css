@@ -64,3 +64,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);f
   .links a{padding:14px 24px}
 }
 @media(prefers-reduced-motion:reduce){.cur{animation:none}html{scroll-behavior:auto}}
+.list{margin:0 0 14px;padding-left:18px;color:var(--muted);font-size:15px}
+.list li{margin-bottom:8px}
+.list strong{color:var(--ink);font-weight:600}

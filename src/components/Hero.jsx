@@ -9,7 +9,7 @@ export default function Hero() {
         <h1>Astha<br /><span>Ankola.</span></h1>
         <p className="role">Aspiring Software Engineer</p>
         <p className="desc">
-          B.Tech IT student at Dharmsinh Desai University, passionate about building meaningful software,
+          B.Tech Computer Engineering student at Dharmsinh Desai University, passionate about building meaningful software,
           solving challenging problems, and exploring full-stack development.
         </p>
         <a className="btn p" href="#projects">View My Work ↗</a>{' '}
